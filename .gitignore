@@ -1,0 +1,6 @@
+raw_files/
+clean_data/
+logs/
+.env
+__pycache__/
+.pytest_cache/
